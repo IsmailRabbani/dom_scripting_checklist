@@ -1,4 +1,4 @@
-/* ================================= 
+/* =================================
   Element Styles
 ==================================== */
 
@@ -13,7 +13,7 @@ body {
 h1,
 p,
 form button {
-  color: white;  
+  color: white;
 }
 h1 {
   font-family: 'Courgette', cursive;
@@ -46,6 +46,13 @@ form button {
   background: #7bcbc4;
   border-radius: .2em;
 }
+.form-message {
+  font-size: .85em;
+  min-height: 1.2em;
+  margin: .5em 0 0;
+  color: #fff3a3;
+  text-shadow: 0 1px 0 rgba(0,0,0, .3);
+}
 ul {
   list-style: none;
   padding: 0;
@@ -62,7 +69,7 @@ ul li {
 button {
   cursor: pointer;
 }
-input, 
+input,
 button {
   border: none;
   outline: none;
@@ -71,15 +78,15 @@ header {
   text-align: center;
   background: linear-gradient(90deg, #d4eece, #55b3d0, #1e7eb7),
               url('../images/header-bg.jpg') no-repeat;
-              background-blend-mode: multiply;    
-              background-size: cover;   
+              background-blend-mode: multiply;
+              background-size: cover;
 }
 header input {
   padding: 12px;
   font-size: 1.15em;
   width: 100%;
 }
-li span, 
+li span,
 li input[type=text] {
   color: #707070;
   font-size: 1.3em;
@@ -95,13 +102,36 @@ li label {
   display: block;
   color: rgba(112, 112, 112, .55);
 }
-li span, 
+li select {
+  font-size: .85em;
+  display: block;
+  color: rgba(112, 112, 112, .8);
+  margin: .3em 0 .5em;
+  padding: .2em;
+  border: 1px solid rgba(0,0,0, .1);
+  border-radius: .2em;
+  background: #fafafa;
+}
+li textarea {
+  display: block;
+  width: 95%;
+  font-family: inherit;
+  font-size: .85em;
+  color: #707070;
+  padding: .4em;
+  margin-bottom: .5em;
+  border: 1px dotted rgba(0,0,0, .2);
+  border-radius: .2em;
+  resize: vertical;
+  min-height: 2.5em;
+}
+li span,
 li input[type=text]:first-child {
   display: block;
 }
 li button {
   font-size: .78em;
-  margin-top: 1.65em;
+  margin-top: .25em;
   margin-right: .4em;
   border-radius: .3em;
   padding: .4em .6em;
@@ -128,7 +158,7 @@ div > label {
   color: #767676;
 }
 
-/* responded */
+/* responded (attending) */
 .responded {
   transition: 0.4s;
   border-color: rgba(88, 183, 205, .9);
@@ -138,7 +168,17 @@ div > label {
   color: rgba(88, 183, 205, 1);
 }
 
-/* ================================= 
+/* not coming */
+.not-coming {
+  transition: 0.4s;
+  border-color: rgba(205, 88, 88, .5);
+}
+.not-coming span {
+  color: rgba(0,0,0, .4);
+  text-decoration: line-through;
+}
+
+/* =================================
   Media Queries
 ==================================== */
 
@@ -179,8 +219,8 @@ div > label {
 @media (min-width: 769px) {
   header {
     height: 280px;
-    padding: 2.5em 1em 1em;  
-    background-position: 0 -95px; 
+    padding: 2.5em 1em 1em;
+    background-position: 0 -95px;
   }
   .main > div {
     float: right;
@@ -216,10 +256,10 @@ div > label {
     display: -webkit-flex;
     display: flex;
     clear: both;
-    
+
     -webkit-justify-content: space-between;
     justify-content: space-between;
-    -webkit-flex-wrap: wrap;    
+    -webkit-flex-wrap: wrap;
     flex-wrap: wrap;
     padding-top: 1.25em;
   }
@@ -231,7 +271,7 @@ div > label {
     margin: 0 1.25% 1em;
   }
 }
-@media (min-width: 880px) { 
+@media (min-width: 880px) {
   ul li {
     -webkit-flex-basis: 20%;
     flex-basis: 20%;
